@@ -13,7 +13,7 @@
 </header>
 <main>
   <h1>Chainer privacy policy</h1>
-  <p class="meta">Last updated 11 December 2026</p>
+  <p class="meta">Last updated 12 December 2026</p>
 
   <div class="summary">
     <p><strong>In short:</strong></p>
@@ -40,9 +40,11 @@
   <p>Sentry (Functional Software, Inc.) receives:</p>
   <ul>
     <li><strong>Crash reports.</strong> Each one holds the error and where in the code it happened, your phone model, the Android version, the game's version, and the last few game events before the crash (for example, that a run started).</li>
+    <li><strong>Two random identifiers on every report:</strong> one Sentry creates for this installation, and one the game draws each time it starts, so that a feedback report sent after a crash can be matched to that crash. They name nothing about you, but a feedback report carries them too, so an email address you leave with feedback can be matched to the other reports from your phone that Sentry still holds.</li>
     <li><strong>Feedback you send</strong> with the <span class="ui">SEND FEEDBACK</span> button. A report holds:
       <ul>
         <li>the text you write, and a name or email address only if you type one in;</li>
+        <li>whether you turned on <span class="ui">tell me when it's fixed</span> (below);</li>
         <li>the game's version and your platform;</li>
         <li>the map, wave and lives if you send it during a run;</li>
         <li>a replay of the run you are playing, or of the last run since you opened the game: the moves you made in it (the links you placed, the routes you drew, the waves you started) and when, so the developer can play the run again. It holds nothing about you or your phone;</li>
@@ -52,6 +54,9 @@
     </li>
   </ul>
   <p>The game does not send your name, email or other identifying details to Sentry unless you type them into feedback. The one exception is cloud save: a feedback report sent from a phone that is signed in carries that cloud-save account's identifier in its save files, which I could match to the account's email, and so does the progress file of a player who received an invite satchel, for each friend it came from (see Invites, below). Data is stored in the EU (Germany) and kept for 30 days.</p>
+  <p><strong>Tell me when it's fixed:</strong> while diagnostics are on, the feedback sheet has a switch, <span class="ui">tell me when it's fixed</span>, off unless you turn it on. With it on, you leave an email address with the report. I use that address only to write to you about that report once the fix is out, and for nothing else. A copy of each such report reaches my mailbox, so the address is kept past Sentry's 30 days: until the email about the fix is sent, and a year at most. An address you type with the switch off may get a reply about that report, and nothing else. The legal basis is your consent, given with the switch; write to me to withdraw it.</p>
+  <p>The game never uses your cloud-save account's email, or anything in a report's save files, to contact you. I write only to an address you leave with a report.</p>
+  <p>If the game closes on a crash that was reported, the next time you open it, it may ask once whether you want to say what you were doing. <span class="ui">REPORT</span> opens the same feedback sheet with the switch on; <span class="ui">NOT NOW</span> sends nothing.</p>
   <p>If diagnostics are off, the button reads <span class="ui">copy a feedback report</span> and copies the report to your clipboard instead. You decide where to paste it, for example into an email to the address above.</p>
 
   <h3>PostHog: gameplay statistics</h3>
@@ -116,6 +121,7 @@
       <thead><tr><th>Data</th><th>Kept for</th></tr></thead>
       <tbody>
         <tr><td>Crash reports and feedback (Sentry)</td><td>30 days</td></tr>
+        <tr><td>An email address left with <em>tell me when it's fixed</em>, and its report (my mailbox)</td><td>until the email about the fix is sent, a year at most</td></tr>
         <tr><td>Gameplay statistics (PostHog)</td><td>up to 1 year</td></tr>
         <tr><td>Purchase record (RevenueCat)</td><td>while the purchase needs to work, or until you ask for deletion</td></tr>
         <tr><td>Advertising data (Google)</td><td>under Google's retention rules</td></tr>
